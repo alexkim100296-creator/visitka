@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #02040a;
+    color: #cbe9ff;
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    display: flex;
+    padding: 30px;
+    max-width: 1400px;
+    margin: auto;
+    gap: 30px;
+}
+
+/* === ЛЕВАЯ ПАНЕЛЬ === */
+
+.sidebar {
+    width: 330px;
+    background: #030914;
+    border: 2px solid #00aaff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 0 25px #009dff60;
+    transition: 0.25s;
+}
+
+.sidebar:hover {
+    box-shadow: 0 0 40px #00b7ff80;
+}
+
+.avatar {
+    width: 100%;
+    border-radius: 12px;
+    border: 2px solid #00baff;
+    margin-bottom: 15px;
+}
+
+.name {
+    font-family: "Orbitron", sans-serif;
+    text-align: center;
+    color: #8dd8ff;
+}
+
+.role {
+    text-align: center;
+    opacity: 0.75;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* === КНОПКА СВЯЗАТЬСЯ === */
+
+.contact-btn {
+    width: 100%;
+    padding: 12px;
+    background: #009dff;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.25s;
+    font-family: "Orbitron";
+}
+
+.contact-btn:hover {
+    background: #14b6ff;
+    box-shadow: 0 0 18px #14b6ff;
+}
+
+/* === СОЦСЕТИ === */
+
+.socials button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #041324;
+    border: 2px solid #00baff;
+    color: #6ed7ff;
+    font-family: "Orbitron";
+    cursor: pointer;
+    transition: 0.25s;
+    border-radius: 7px;
+}
+
+.socials button:hover {
+    background: #00baff;
+    color: #00121f;
+    box-shadow: 0 0 20px #00d5ff;
+    transform: scale(1.06);
+}
+
+/* === ПРАВАЯ ЧАСТЬ === */
+
+.content {
+    flex: 1;
+}
+
+.title {
+    font-family: "Orbitron";
+    font-size: 36px;
+    color: #7ad7ff;
+    text-shadow: 0 0 25px #0bb9ff;
+}
+
+.subtitle {
+    opacity: 0.75;
+    margin-bottom: 25px;
+}
+
+/* === РАЗДЕЛЫ === */
+
+.section-title {
+    font-family: "Orbitron";
+    margin-top: 30px;
+    color: #53c9ff;
+    text-shadow: 0 0 10px #00baff;
+}
+
+/* === SKILLS === */
+
+.skills span {
+    background: #041324;
+    border: 2px solid #0bb6ff80;
+    padding: 8px 14px;
+    margin: 6px;
+    display: inline-block;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.25s;
+}
+
+.skills span:hover {
+    background: #00baff;
+    color: #000;
+    box-shadow: 0 0 18px #00c8ff;
+    transform: scale(1.1);
+}
+
+/* === PROJECTS === */
+
+.project {
+    margin: 20px 0;
+    padding: 15px;
+    border-left: 3px solid #00baff;
+    background: #030914;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateX(12px);
+    box-shadow: 0 0 18px #00baff60;
+}
+
+.footer {
+    margin-top: 40px;
+    opacity: 0.6;
+    text-align: center;
+    color: #6ed7ff;
+}
